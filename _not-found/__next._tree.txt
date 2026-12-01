@@ -1,4 +1,4 @@
-:HL["/ahobi-project/_next/static/chunks/43dbsmnb2c-d5.css","style"]
+:HL["/ahobi-project/_next/static/chunks/0v1j1e0-5kab9.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"kfOSUfnJzRufNAkptroue","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"NP1t6Sgo1096SLVDD0GDJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
